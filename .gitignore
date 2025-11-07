@@ -1,3 +1,8 @@
 .env
 Vector_DB
 venv
+*.pdf
+*.csv
+*.json
+*.pkl
+*.txt
